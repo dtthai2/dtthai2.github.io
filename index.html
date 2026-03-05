@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | MSBA – UW–Madison</title>
+  <meta name="description"
+    content="Personal portfolio of a University of Wisconsin-Madison Master's in Business Analytics student showcasing projects in optimization, web development, and home server infrastructure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">DT<span class="dot accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Based in Minneapolis, MN</p>
+      <h1 class="hero-headline reveal accent-gradient">
+        Donald Thai
+      </h1>
+      <p class="hero-sub reveal">
+        Graduate student at the <strong>University of Wisconsin–Madison</strong> pursuing a
+        Master's of Science in Business Analytics.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#about" class="btn btn-ghost">About Me</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Background</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a graduate student at the <span class="accent">University of Wisconsin–Madison</span>
+            completing my M.S. in Business Analytics.
+          </p>
+          <p>
+            I received my undergraduate degree from UW–Madison, with a double major in
+            <span class="accent">Finance</span> and <span class="accent">Information Systems</span>.
+          </p>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card">
+            <div class="info-card-icon">🎓</div>
+            <div>
+              <h4>Education</h4>
+              <p>M.S. Business Analytics</p>
+              <p class="muted">University of Wisconsin–Madison</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">📐</div>
+            <div>
+              <h4>Undergraduate</h4>
+              <p>B.B.A. Finance & Information Systems</p>
+              <p class="muted">University of Wisconsin–Madison</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">📍</div>
+            <div>
+              <h4>Hometown</h4>
+              <p>Minneapolis, Minnesota</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">⚡</div>
+            <div>
+              <h4>Focus Areas</h4>
+              <p>Analytics · Financial Services</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Work</span>
+        <h2>Featured Projects</h2>
+      </div>
+      <div class="projects-list">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card reveal" id="project-1">
+          <div class="project-number">01</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Optimization</span>
+              <span class="tag">Simulation</span>
+              <span class="tag">Operations Research</span>
+            </div>
+            <h3 class="project-title">Optimization Model for Restaurant Seating</h3>
+            <p class="project-desc">
+              Built an optimization model for restaurant seating powered by a simulation of
+              customer reservations. The model recommends the most optimal number of reservation
+              slots and time windows to make available, balancing throughput, wait times,
+              and operational constraints to maximize efficiency and guest satisfaction.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="highlight-label">Method</span>
+                <span>Simulation + Integer Programming</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-label">Outcome</span>
+                <span>Optimal slot & time recommendations</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-accent-bar" style="--accent-color: var(--color-accent-blue);"></div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card reveal" id="project-2">
+          <div class="project-number">02</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">Database Design</span>
+              <span class="tag">Full-Stack</span>
+            </div>
+            <h3 class="project-title">Transracial Adoptee Student Organization Website & Database</h3>
+            <p class="project-desc">
+              Designed and developed a fully functional website for a student organization
+              centered on building community among transracial adoptees. Implemented a rich
+              feature set, including photo storage, calendar integration, secure member login,
+              and attendance tracking, to support the organization's engagement and operations.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="highlight-label">Features</span>
+                <span>Auth · Calendar · Photo Storage · Attendance</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-label">Type</span>
+                <span>Full-Stack Web App + Database</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-accent-bar" style="--accent-color: var(--color-accent-purple);"></div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card reveal" id="project-3">
+          <div class="project-number">03</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">DevOps</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Home Server</span>
+            </div>
+            <h3 class="project-title">Game & Entertainment Home Server</h3>
+            <p class="project-desc">
+              Transformed an old computer into a personal home server for game hosting and
+              media entertainment. Leveraged Docker containers to cleanly separate services,
+              isolating media storage from game servers, with full remote functionality
+              enabled via secure shell (SSH) and a command-line interface.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="highlight-label">Stack</span>
+                <span>Docker · SSH · CLI</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-label">Type</span>
+                <span>Infrastructure / Self-Hosted</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-accent-bar" style="--accent-color: var(--color-accent-green);"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2>Let's Connect</h2>
+        <a href="mailto:dtthai2@wisc.edu" class="btn btn-primary btn-large" id="email-btn">
+          Send Me a Message
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-logo">DT<span class="accent">.</span></span>
+      <p class="footer-copy">© 2026 · University of Wisconsin-Madison · Minneapolis, MN</p>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
